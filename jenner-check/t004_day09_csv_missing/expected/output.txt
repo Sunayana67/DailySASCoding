@@ -1,0 +1,19 @@
+                              Reading data stored in CSV file using informats and formats                              1
+                                                                                   09:25 Sunday, December 13, 2026
+
+                              Obs    Subj    Name                         DOB      Salary
+
+                               1     001     Christopher Mullens    12NOV1955     $45,200
+                               2     002     Michelle Kwo           12SEP1955     $78,123
+                               3     003     Roger W. McDonald      01JAN1960    $107,200
+
+
+                    Reading data stored in text file with missing value using informats and formats                    2
+                                                                                   09:25 Sunday, December 13, 2026
+
+                              Obs    Subj    Name                         DOB      Salary
+
+                               1     001     Christopher Mullens    12NOV1955     $45,200
+                               2     002     Michelle Kwo           12SEP1955     $78,123
+                               3     003     Roger W. McDonald      01JAN1960    $107,200
+

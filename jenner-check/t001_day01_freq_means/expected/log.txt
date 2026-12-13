@@ -1,0 +1,50 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*
+5          The task: you have data values in a text file. These values represent Gender (M or F),
+6          Age, Height, and Weight. Each data value is separated from the next by one or more
+7          blanks. You want to produce two reports: one showing the frequencies for Gender (how
+8          many Ms and Fs); the other showing the average age, height, and weight for all the
+9          subjects.
+10         */
+11         /*
+12         Data used: Mydata.txt
+13         */
+14         *Code:;
+15
+16         data demographic;
+17         	input Gender $ Age Height Weight;
+18         	datalines;
+24         ;
+25         run;
+
+NOTE: The data set WORK.DEMOGRAPHIC has 5 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+26
+27         title "Gender Frequencies";
+28
+29         proc freq data=demographic;
+30         	tables Gender;
+31         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+32
+33         title "Summary Statistics";
+34
+35         proc means data=demographic;
+36         	var Age Height Weight;
+37         run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

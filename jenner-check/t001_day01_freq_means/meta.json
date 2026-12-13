@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_day01_freq_means",
+  "source_file": "Day01.sas",
+  "source_blob_sha": "454e64cecb91ac9e8074e0e20b30e9b85a20cba5",
+  "source_commit": "0fc044ab5c2c92551dc9f7afc4e5d28f95e842ee",
+  "notes": "see script.sas; environment-only edits (inline datalines for external data files)"
+}

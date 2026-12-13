@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_day08_informats_formats",
+  "source_file": "Day08.sas",
+  "source_blob_sha": "5fa24900392518ed64835aa17be9456b5073b3ff",
+  "source_commit": "0fc044ab5c2c92551dc9f7afc4e5d28f95e842ee",
+  "notes": "see script.sas; environment-only edits (inline datalines for external data files)"
+}

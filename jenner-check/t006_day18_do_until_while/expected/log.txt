@@ -1,0 +1,178 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* The task: How many years you need to keep your $100 in the bank at 3.75% interest
+5          to double your money. Use DO UNTIL */
+6
+7          data double;
+8          Interest = .0375;
+9          Total = 100;
+10         do until (Total ge 200);
+11          Year + 1;
+12          Total = Total + Interest*Total;
+13          output;
+14         end;
+15         format Total dollar10.2;
+16         run;
+
+NOTE: The data set WORK.DOUBLE has 19 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+17
+18         title "Listing of DOUBLE";
+19
+20         proc print data=double noobs;
+21         run;
+
+NOTE: There were 19 observations read from the data set WORK.DOUBLE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+22
+23
+24
+25         /*The task: Demonstrate that DO UNTIL loop always executes at least once.*/
+26
+27         data double;
+28         Interest = .0375;
+29         Total = 300;
+30         do until (Total gt 200);
+31          Year + 1;
+32          Total = Total + Interest*Total;
+33          output;
+34         end;
+35         format Total dollar10.2;
+36         run;
+
+NOTE: The data set WORK.DOUBLE has 1 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37
+38
+39
+40         /* The task: How many years you need to keep your $100 in the bank at 3.75% interest
+41         to double your money. Use DO WHILE. */
+42         data double;
+43         Interest = .0375;
+44         Total = 100;
+45         do while (Total le 200);
+46          Year + 1;
+47          Total = Total + Interest*Total;
+48          output;
+49         end;
+50         format Total dollar10.2;
+51         run;
+
+NOTE: The data set WORK.DOUBLE has 19 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+52
+53         proc print data=double noobs;
+54         title "Listing of DOUBLE";
+55         run;
+
+NOTE: There were 19 observations read from the data set WORK.DOUBLE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+56
+57
+58
+59         /*The task: Demonstrate that DO WHILE loops are evaluated at the top */
+60
+61         data double;
+62         Interest = .0375;
+63         Total = 300;
+64         do while (Total lt 200);
+65          Year + 1;
+66          Total = Total + Interest*Total;
+67          output;
+68         end;
+69         format Total dollar10.2;
+70         run;
+
+NOTE: The data set WORK.DOUBLE has 0 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+71
+72
+73
+74         /* The task: Combining a DO UNTIL and iterative DO loop to prevent infinite loop*/
+75
+76         data double;
+77         Interest = .0375;
+78         Total = 100;
+79         do Year = 1 to 100 until (Total gt 200);
+80          Total = Total + Interest*Total;
+81          output;
+82         end;
+83         format Total dollar10.2;
+84         run;
+
+NOTE: The data set WORK.DOUBLE has 19 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+85
+86
+87
+88         /* The task: Demonstrating the LEAVE statement*/
+89
+90         data leave_it;
+91         Interest = .0375;
+92         Total = 100;
+93         do Year = 1 to 100;
+94          Total = Total + Interest*Total;
+95          output;
+96          if Total ge 200 then leave;
+97         end;
+98         format Total dollar10.2;
+99         run;
+
+NOTE: The data set WORK.LEAVE_IT has 19 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+100
+101
+102
+103        /* The task: Demonstrating a CONTINUE statement*/
+104
+105        data continue_on;
+106        Interest = .0375;
+107        Total = 100;
+108        do Year = 1 to 100 until (Total ge 200);
+109         Total = Total + Interest*Total;
+110         if Total le 150 then continue;
+111         output;
+112        end;
+113        format Total dollar10.2;
+114        run;
+
+NOTE: The data set WORK.CONTINUE_ON has 8 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

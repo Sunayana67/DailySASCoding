@@ -1,0 +1,50 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*
+5          The Task: Read data stored in txt file using informats and formats
+6          */
+7          * Data Used: bank.txt;
+8
+9          data financial;
+10         	input @1 Subj $3.
+11                   @4 DOB mmddyy10.
+12                   @14 Gender $1.
+13                   @15 Balance 7.;
+14         	datalines;
+19         ;
+20         run;
+
+NOTE: The data set WORK.FINANCIAL has 4 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+21
+22         title "Reading data using informats";
+23
+24         proc print data=financial;
+25         run;
+
+NOTE: There were 4 observations read from the data set WORK.FINANCIAL.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+26
+27         title "Reading data using informats and displaying using formats";
+28
+29         proc print data=financial;
+30         	format DOB mmddyy10.
+31                    Balance dollar11.2;
+32         run;
+
+NOTE: There were 4 observations read from the data set WORK.FINANCIAL.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

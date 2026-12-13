@@ -1,0 +1,65 @@
+                                   Using a sum statement to create a cumulative total                                  1
+                                                                                   09:25 Sunday, December 13, 2026
+
+                                           Obs    Day     Revenue       Total
+
+                                            1     Mon      $1,000      $1,000
+                                            2     Tue      $1,500      $2,500
+                                            3     Wed           .      $2,500
+                                            4     Thu      $2,000      $4,500
+                                            5     Fri      $3,000      $7,500
+
+
+                                       Using a sum statement to create a counter                                       2
+                                                                                   09:25 Sunday, December 13, 2026
+
+                                                                Miss
+                                                  Obs    x    Counter
+
+                                                   1     2       0
+                                                   2     .       1
+                                                   3     7       1
+                                                   4     .       2
+
+
+                                                Total amount every year            09:25 Sunday, December 13, 2026     3
+
+                                         Obs    Interest         Total    Year
+
+                                          1      0.0375        $103.75      1
+                                          2      0.0375        $107.64      2
+                                          3      0.0375        $111.68      3
+
+
+                                           Table of Squares and Square Roots       09:25 Sunday, December 13, 2026     4
+
+                                                                 Square
+                                                 n    Square      Root
+
+                                                 1        1     1.00000
+                                                 2        4     1.41421
+                                                 3        9     1.73205
+                                                 4       16     2.00000
+                                                 5       25     2.23607
+                                                 6       36     2.44949
+                                                 7       49     2.64575
+                                                 8       64     2.82843
+                                                 9       81     3.00000
+                                                10      100     3.16228
+
+
+                                                    Nesting of Loops               09:25 Sunday, December 13, 2026     5
+
+                                            Obs    Group      Subj    Score
+
+                                              1    Placebo      1      250
+                                              2    Placebo      2      222
+                                              3    Placebo      3      230
+                                              4    Placebo      4      210
+                                              5    Placebo      5      199
+                                              6    Active       1      166
+                                              7    Active       2      183
+                                              8    Active       3      123
+                                              9    Active       4      129
+                                             10    Active       5      234
+
