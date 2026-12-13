@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-13T09:25:45.658540Z",
+  "_captured_run_id": "r_0d43ebcf3e454c1098f81cd1ef90f106",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.FINANCIAL has 4 observations and 4 variables.",
+    "NOTE: There were 4 observations read from the data set WORK.FINANCIAL."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

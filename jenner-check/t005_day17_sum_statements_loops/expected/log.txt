@@ -1,0 +1,162 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* The task: Create a test data set (Revenue) and attempt to create the cumulative sum */
+5
+6          data revenue;
+7          input Day : $3.
+8          Revenue : dollar6.;
+9          Total + Revenue;
+10         format Revenue Total dollar8.;
+11         datalines;
+17         ;
+18         run;
+
+NOTE: The data set WORK.REVENUE has 5 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+19
+20         title 'Using a sum statement to create a cumulative total';
+21
+22         proc print data= revenue;
+23         run;
+
+NOTE: There were 5 observations read from the data set WORK.REVENUE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+24
+25
+26
+27         /* The task: Create counters using SUM statements.*/
+28
+29         data counter;
+30         input x;
+31         if missing(x) then MissCounter + 1;
+32         datalines;
+37         ;
+38         run;
+
+NOTE: The data set WORK.COUNTER has 4 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+39
+40         title 'Using a sum statement to create a counter';
+41
+42         proc print data= counter;
+43         run;
+
+NOTE: There were 4 observations read from the data set WORK.COUNTER.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+44
+45
+46
+47         /* The task: Compute the total amount of money you will have if you start with $100
+48         and invest it at a 3.75% interest rate for 3 years.*/
+49         data compound;
+50         Interest = .0375;
+51         Total = 100;
+52         do Year = 1 to 3;
+53          Total + Interest*Total;
+54          output;
+55         end;
+56         format Total dollar10.2;
+57         run;
+
+NOTE: The data set WORK.COMPOUND has 3 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+58
+59         title 'Total amount every year';
+60
+61         proc print data= compound;
+62         run;
+
+NOTE: There were 3 observations read from the data set WORK.COMPOUND.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+63
+64
+65
+66         /*The task: Generate a table of the integers from 1 to 10, along with their squares and square
+67          roots using iterative DO loop.*/
+68         data table;
+69         do n = 1 to 10;
+70          Square = n*n;
+71          SquareRoot = sqrt(n);
+72          output;
+73         end;
+74         run;
+
+NOTE: The data set WORK.TABLE has 10 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+75
+76         title "Table of Squares and Square Roots";
+77
+78         proc print data=table noobs;
+79         run;
+
+NOTE: There were 10 observations read from the data set WORK.TABLE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+80
+81
+82
+83         /*The task: Demonstrate nesting of Do loops. */
+84
+85         data easyway;
+86         do Group = 'Placebo','Active';
+87         do Subj = 1 to 5;
+88          input Score @;
+89          output;
+90         end;
+91         end;
+92         datalines;
+95          ;
+96         run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.EASYWAY has 10 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+97
+98         title 'Nesting of Loops';
+99
+100        proc print data= easyway;
+101        run;
+
+NOTE: There were 10 observations read from the data set WORK.EASYWAY.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

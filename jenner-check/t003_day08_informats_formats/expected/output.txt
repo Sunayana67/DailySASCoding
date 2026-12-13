@@ -1,0 +1,20 @@
+                                              Reading data using informats         09:25 Sunday, December 13, 2026     1
+
+                                      Obs    Subj     DOB     Gender     Balance
+
+                                       1     001     -1533      M         1145.00
+                                       2     002     15297      F        18722.00
+                                       3     003     -5717      M          123.45
+                                       4     004     -5273      F       -12345.00
+
+
+                               Reading data using informats and displaying using formats                               2
+                                                                                   09:25 Sunday, December 13, 2026
+
+                                   Obs    Subj           DOB    Gender        Balance
+
+                                    1     001     10/21/1955      M         $1,145.00
+                                    2     002     11/18/2001      F        $18,722.00
+                                    3     003     05/07/1944      M           $123.45
+                                    4     004     07/25/1945      F       -$12,345.00
+

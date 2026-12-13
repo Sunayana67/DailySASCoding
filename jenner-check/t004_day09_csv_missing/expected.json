@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-13T09:25:46.410619Z",
+  "_captured_run_id": "r_2503c28341894375b61f7625ddd76b09",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.FINANCIAL_CSV has 3 observations and 4 variables.",
+    "NOTE: There were 3 observations read from the data set WORK.FINANCIAL_CSV.",
+    "NOTE: The data set WORK.FINANCIAL_TEXT has 3 observations and 4 variables.",
+    "NOTE: There were 3 observations read from the data set WORK.FINANCIAL_TEXT."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

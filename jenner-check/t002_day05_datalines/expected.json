@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-13T09:25:44.049778Z",
+  "_captured_run_id": "r_49b280302a9241ebb94aa95e40573f03",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.DEMOGRAPHIC_BLANK has 5 observations and 4 variables.",
+    "NOTE: There were 5 observations read from the data set WORK.DEMOGRAPHIC_BLANK.",
+    "NOTE: The data set WORK.DEMOGRAPHIC_COMMA has 5 observations and 4 variables.",
+    "NOTE: There were 5 observations read from the data set WORK.DEMOGRAPHIC_COMMA."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

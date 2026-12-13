@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-13T09:25:48.659960Z",
+  "_captured_run_id": "r_d8720e346ef44e0eac07805767b4c312",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.DOUBLE has 19 observations and 3 variables.",
+    "NOTE: There were 19 observations read from the data set WORK.DOUBLE.",
+    "NOTE: The data set WORK.DOUBLE has 1 observations and 3 variables.",
+    "NOTE: The data set WORK.DOUBLE has 0 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,23 @@
+                                    Reading data from datalines separated by blanks                                    1
+                                                                                   09:25 Sunday, December 13, 2026
+
+                                        Obs    Gender    Age    Height    Weight
+
+                                         1       M        50      68        155
+                                         2       F        23      60        101
+                                         3       M        65      72        220
+                                         4       F        35      65        133
+                                         5       M        15      71        166
+
+
+                                     Reading data from datalines separated by comma                                    2
+                                                                                   09:25 Sunday, December 13, 2026
+
+                                        Obs    Gender    Age    Height    Weight
+
+                                         1       M        50      68        155
+                                         2       F        23      60        101
+                                         3       M        65      72        220
+                                         4       F        35      65        133
+                                         5       M        15      71        166
+

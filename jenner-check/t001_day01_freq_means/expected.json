@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-13T09:25:42.791373Z",
+  "_captured_run_id": "r_ac8589682a9447a1b7762d3937a1ecfd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.DEMOGRAPHIC has 5 observations and 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
